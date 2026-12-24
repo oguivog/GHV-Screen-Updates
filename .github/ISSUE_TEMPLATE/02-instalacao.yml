@@ -1,0 +1,56 @@
+name: Instalação e atualização
+description: Informe uma falha ao baixar, instalar ou atualizar o GHV Screen no Windows.
+title: '[Instalação] '
+body:
+- type: markdown
+  attributes:
+    value: '**Este relato será público.** Não inclua senhas, tokens, dados pessoais ou detalhes de vulnerabilidades. Para assuntos privados, abra um ticket no Discord da GHV Studios.'
+- type: dropdown
+  id: sistema
+  attributes:
+    label: Versão do Windows
+    options:
+    - Windows 10
+    - Windows 11
+    - Outra versão
+  validations:
+    required: true
+- type: dropdown
+  id: etapa
+  attributes:
+    label: Em qual etapa ocorreu a falha?
+    options:
+    - Download
+    - Instalação inicial
+    - Atualização automática
+    - Abertura após atualizar
+  validations:
+    required: true
+- type: input
+  id: versao
+  attributes:
+    label: Versão do GHV Screen
+    placeholder: Se não souber, deixe em branco.
+  validations:
+    required: false
+- type: input
+  id: origem
+  attributes:
+    label: Origem do arquivo
+    placeholder: Site oficial, GitHub, atualizador automático ou outra origem.
+  validations:
+    required: true
+- type: textarea
+  id: falha
+  attributes:
+    label: O que aconteceu?
+    placeholder: Descreva onde o processo parou e o que você já tentou. Se o antivírus alertou, não execute o arquivo.
+  validations:
+    required: true
+- type: textarea
+  id: erro
+  attributes:
+    label: Mensagem de erro ou captura de tela
+    placeholder: Oculte dados pessoais, caminhos com seu nome e códigos de sala.
+  validations:
+    required: false
