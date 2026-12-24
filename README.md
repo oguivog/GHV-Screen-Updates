@@ -1,10 +1,15 @@
 <div align="center">
 
-# GHV Screen
+<img src="assets/ghv-screen.jpg" width="100%" alt="GHV Screen — Sua tela. Seus amigos. Sem complicações.">
 
-**Sua tela. Seus amigos. Sem complicações.**
+[![Última versão](https://img.shields.io/github/v/release/oguivog/GHV-Screen-Updates?label=vers%C3%A3o&color=1469DA&labelColor=101E36)](https://github.com/oguivog/GHV-Screen-Updates/releases/latest)
+[![Downloads de arquivos das releases](https://img.shields.io/github/downloads/oguivog/GHV-Screen-Updates/total?label=downloads&color=007C92&labelColor=101E36)](https://github.com/oguivog/GHV-Screen-Updates/releases)
+![Windows 10 e 11 de 64 bits](https://img.shields.io/badge/Windows-10%20%7C%2011%20%C2%B7%2064%20bits-1469DA?labelColor=101E36)
 
-[Baixar para Windows](https://ghvscreen.vercel.app/) · [Abrir no celular](https://ghvscreenserverapi.shardweb.app/app/) · [Última versão](https://github.com/oguivog/GHV-Screen-Updates/releases/latest) · [Histórico de versões](https://github.com/oguivog/GHV-Screen-Updates/releases)
+[![Baixar para Windows](https://img.shields.io/badge/Baixar%20para%20Windows-075FD4?style=for-the-badge)](https://ghvscreen.vercel.app/)
+[![Abrir no celular](https://img.shields.io/badge/Abrir%20no%20celular-006D83?style=for-the-badge)](https://ghvscreenserverapi.shardweb.app/app/)
+
+[Última versão](https://github.com/oguivog/GHV-Screen-Updates/releases/latest) · [Histórico de versões](https://github.com/oguivog/GHV-Screen-Updates/releases) · [Relatar problema ou sugerir melhoria](https://github.com/oguivog/GHV-Screen-Updates/issues/new/choose)
 
 </div>
 
