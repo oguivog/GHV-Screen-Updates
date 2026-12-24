@@ -4,7 +4,7 @@
 
 **Sua tela. Seus amigos. Sem complicações.**
 
-[Baixar para Windows](https://ghvscreen.vercel.app/) · [Abrir no celular](https://ghvscreenserverapi.shardweb.app/app/) · [Última versão](https://github.com/oguivog/GHV-Screen/releases/latest) · [Histórico de versões](https://github.com/oguivog/GHV-Screen/releases)
+[Baixar para Windows](https://ghvscreen.vercel.app/) · [Abrir no celular](https://ghvscreenserverapi.shardweb.app/app/) · [Última versão](https://github.com/oguivog/GHV-Screen-Updates/releases/latest) · [Histórico de versões](https://github.com/oguivog/GHV-Screen-Updates/releases)
 
 </div>
 
@@ -16,7 +16,7 @@ O **GHV Screen** é um aplicativo gratuito da GHV Studios para compartilhar a te
 | --- | --- |
 | Compartilhar minha tela no PC | Acesse o [site oficial](https://ghvscreen.vercel.app/) e baixe o instalador universal para Windows 10 ou 11 de 64 bits. |
 | Assistir e conversar pelo celular | Abra o [GHV Screen Web](https://ghvscreenserverapi.shardweb.app/app/) no navegador do Android ou iOS. Entre com o Discord e acesse a sala sem instalar o aplicativo. |
-| Conferir uma atualização | Consulte a [versão mais recente](https://github.com/oguivog/GHV-Screen/releases/latest) ou compare as publicações no [histórico](https://github.com/oguivog/GHV-Screen/releases). |
+| Conferir uma atualização | Consulte a [versão mais recente](https://github.com/oguivog/GHV-Screen-Updates/releases/latest) ou compare as publicações no [histórico](https://github.com/oguivog/GHV-Screen-Updates/releases). |
 
 ## Instalação e atualizações
 
