@@ -1,0 +1,47 @@
+name: Reportar um problema
+description: Relate uma falha no aplicativo ou na versão web. Para falhas de instalação, use o formulário específico.
+title: '[Falha] '
+body:
+- type: markdown
+  attributes:
+    value: '**Este relato será público.** Não inclua senhas, tokens, dados pessoais ou detalhes de vulnerabilidades. Para assuntos privados, abra um ticket no Discord da GHV Studios.'
+- type: dropdown
+  id: plataforma
+  attributes:
+    label: Onde você usa o GHV Screen?
+    options:
+    - Windows 10
+    - Windows 11
+    - Navegador no Android
+    - Navegador no iOS
+    - Outro ambiente
+  validations:
+    required: true
+- type: input
+  id: versao
+  attributes:
+    label: Versão do GHV Screen
+    placeholder: Se não souber, deixe em branco.
+  validations:
+    required: false
+- type: textarea
+  id: passos
+  attributes:
+    label: Como reproduzir a falha?
+    placeholder: Descreva os passos desde a entrada na sala.
+  validations:
+    required: true
+- type: textarea
+  id: resultado
+  attributes:
+    label: O que aconteceu?
+    placeholder: Informe o que você esperava e o que aconteceu de fato.
+  validations:
+    required: true
+- type: textarea
+  id: erro
+  attributes:
+    label: Mensagem de erro ou captura de tela
+    placeholder: Oculte dados pessoais, caminhos com seu nome e códigos de sala.
+  validations:
+    required: false
